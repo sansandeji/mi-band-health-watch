@@ -1,0 +1,12 @@
+{
+  "utc_offset": 8,
+  "hours": ["0700", "2230"],
+  "night_yellow": [7, 5],
+  "night_red": [10, 8],
+  "day_yellow": 12,
+  "day_red": 18,
+  "day_blocks": 4,
+  "frozen_sync_minutes": 120,
+  "alarm": true,
+  "calendar_id": 1
+}
